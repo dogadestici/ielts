@@ -16,7 +16,7 @@ GitHub'da `ielts` adlı bir repo oluşturup dosyaları yükleyin. Settings → P
 
 ## Durum ve sınırlamalar
 
-52 günlük plan mevcuttur. Görevlerde kaynaklar kütüphane seviyesindedir; her gün için belirli test veya soru doğrulanmamıştır. Soru bankası, otomatik puanlama, yerel çift panelli Reading, ayrıntılı analiz ve spaced repetition henüz uygulanmamıştır. Süreler genel tahmindir; müfredattaki deneme ve kamp sürelerini yansıtmayabilir. Geri bildirim ve yedek doğrulaması temel düzeydedir. Tam kapsamlı orijinal şartname uygulanmış sayılmamalıdır. Haricî kaynaklar çevrimdışı çalışmaz.
+52 günlük plan mevcuttur. Görevlerde kaynaklar kütüphane seviyesindedir; her gün için belirli test veya soru doğrulanmamıştır. Geniş soru bankası, otomatik IELTS band puanlama, yerel çift panelli Reading ve ayrıntılı analiz henüz uygulanmamıştır. Süreler genel tahmindir; müfredattaki deneme ve kamp sürelerini yansıtmayabilir. Geri bildirim ve yedek doğrulaması temel düzeydedir. Tam kapsamlı orijinal şartname uygulanmış sayılmamalıdır. Haricî kaynaklar çevrimdışı çalışmaz.
 
 ## Daily plan and source verification
 
@@ -29,3 +29,7 @@ Each task has a status, an optional reminder on a chosen later study day, source
 ## Grammar Academy and Vocabulary Lab
 
 Each of the 52 study days points to a short original grammar lesson and a three-question interactive exercise. Questions are learning material, not official IELTS items; mixed diagnostic days use a focused companion lesson. Vocabulary offers a rotating set from a bank of 45 original words, a personal dictionary and self-rated spaced review at 1, 3, 7 and 14 day intervals. Words and quiz choices are included in JSON backups. These starter sets repeat and do not yet cover the full originally requested curriculum or larger question bank. Test with `node tests/academy.test.cjs`.
+
+## Writing and Speaking
+
+Writing Studio includes original IELTS-style Task 1 tables (4 datasets), 7 rotating Task 2 prompts, a timer, word count, separate plan, original and revision fields, and optional evaluator notes. A custom prompt can replace the suggestion; Task 1 and Task 2 records are separate for each date. Speaking offers 5 rotating original question sets, copyable examiner instructions, one- and two-minute countdowns, and optional self-assessment and evaluator notes. Neither section assigns a band or collects audio. Entries are stored locally and included in the JSON backup. Run `node tests/productive.test.cjs` to check prompt, data and timer helpers.
