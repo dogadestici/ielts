@@ -17,3 +17,7 @@ GitHub'da `ielts` adlı bir repo oluşturup dosyaları yükleyin. Settings → P
 ## Durum ve sınırlamalar
 
 52 günlük plan mevcuttur. Görevlerde kaynaklar kütüphane seviyesindedir; her gün için belirli test veya soru doğrulanmamıştır. Soru bankası, otomatik puanlama, interaktif grammar/vocabulary alıştırmaları, yerel çift panelli Reading, zamanlayıcı, ayrıntılı analiz ve spaced repetition henüz uygulanmamıştır. Süreler genel tahmindir; müfredattaki deneme ve kamp sürelerini yansıtmayabilir. Geri bildirim ve yedek doğrulaması temel düzeydedir. Tam kapsamlı orijinal şartname uygulanmış sayılmamalıdır. Haricî kaynaklar çevrimdışı çalışmaz.
+
+## Daily plan and source verification
+
+All 52 days have four guided task cards with time budgets, steps and source or review guidance. The finals period has an optional extra task; 29 January is a light review. Official British Council and IELTS.org library pages were checked on 9 December 2026. Available samples are limited and can reuse passages; no claim is made that 52 unique tests or all exact topic matches were verified. Some tasks require choosing an appropriate resource or reusing a previous attempt. The figures shown are planned time, not automatic timers. Run `node tests/planner.test.cjs` for the calendar and routing checks.
