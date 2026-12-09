@@ -16,7 +16,7 @@ GitHub'da `ielts` adlı bir repo oluşturup dosyaları yükleyin. Settings → P
 
 ## Durum ve sınırlamalar
 
-52 günlük plan mevcuttur. Görevlerde kaynaklar kütüphane seviyesindedir; her gün için belirli test veya soru doğrulanmamıştır. Geniş soru bankası, otomatik IELTS band puanlama, yerel çift panelli Reading ve ayrıntılı analiz henüz uygulanmamıştır. Süreler genel tahmindir; müfredattaki deneme ve kamp sürelerini yansıtmayabilir. Geri bildirim ve yedek doğrulaması temel düzeydedir. Tam kapsamlı orijinal şartname uygulanmış sayılmamalıdır. Haricî kaynaklar çevrimdışı çalışmaz.
+52 günlük plan mevcuttur. Görevlerde kaynaklar kütüphane seviyesindedir; her gün için belirli test veya soru doğrulanmamıştır. Geniş soru bankası, otomatik IELTS band puanlama, ayrıntılı analiz henüz uygulanmamıştır. Süreler genel tahmindir; müfredattaki deneme ve kamp sürelerini yansıtmayabilir. Geri bildirim ve yedek doğrulaması temel düzeydedir. Tam kapsamlı orijinal şartname uygulanmış sayılmamalıdır. Haricî kaynaklar çevrimdışı çalışmaz.
 
 ## Daily plan and source verification
 
@@ -33,3 +33,7 @@ Each of the 52 study days points to a short original grammar lesson and a three-
 ## Writing and Speaking
 
 Writing Studio includes original IELTS-style Task 1 tables (4 datasets), 7 rotating Task 2 prompts, a timer, word count, separate plan, original and revision fields, and optional evaluator notes. A custom prompt can replace the suggestion; Task 1 and Task 2 records are separate for each date. Speaking offers 5 rotating original question sets, copyable examiner instructions, one- and two-minute countdowns, and optional self-assessment and evaluator notes. Neither section assigns a band or collects audio. Entries are stored locally and included in the JSON backup. Run `node tests/productive.test.cjs` to check prompt, data and timer helpers.
+
+## Reading Lab and Error Clinic
+
+Reading Lab contains three original short practice passages with 30 multiple-choice and True/False/Not Given questions, evidence and explanations. The desktop layout has separate scrollable panels; mobile uses a single column. Answers, flags and a 20-minute countdown persist locally. Time expiry preserves answers for manual submission. Incorrect answered questions are added once to Error Clinic, where errors from any skill can also be entered, scheduled and updated manually. Results and clinic entries are included in JSON backups and daily reports. These are not official questions or complete 40-question tests; there is no highlighting, import, full test simulation or automatic mastery assessment. Run `node tests/reading.test.cjs` to check the bank and scoring.
