@@ -3,12 +3,15 @@
 /* Allow grid children and the horizontally scrolling navigation to shrink. */
 .layout > *{min-width:0}nav{min-width:0;max-width:100%}
 /* Reading preferences mirror the reference site's five themes. */
-:root{--page:#f6f6f1;--surface:#fff;--ink:#263c34;--muted:#63756a;--border:#dce5db;--soft:#e9f0e9;--accent:#294c3c;--on-accent:#fff;--reading-font:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+:root{--page:#f6f6f1;--surface:#fff;--ink:#263c34;--muted:#63756a;--border:#dce5db;--soft:#e9f0e9;--accent:#294c3c;--on-accent:#fff;--reading-font:"Palatino Linotype","Book Antiqua",Palatino,Georgia,serif}
 :root[data-theme=warm]{--page:#f4ead9;--surface:#fff9ee;--ink:#41362b;--muted:#766755;--border:#e2d2b8;--soft:#eee0cb;--accent:#6c5038;--on-accent:#fff}
 :root[data-theme=cool]{--page:#eaf0f4;--surface:#f8fbfd;--ink:#253b48;--muted:#607784;--border:#ccdce4;--soft:#e1edf2;--accent:#365e70;--on-accent:#fff}
 :root[data-theme=black]{--page:#000;--surface:#111;--ink:#f4f4f1;--muted:#b4bdb7;--border:#393d3a;--soft:#202721;--accent:#b8d0bb;--on-accent:#101a12}
 :root[data-theme=matte]{--page:#222825;--surface:#303834;--ink:#edf2ed;--muted:#bdcbbf;--border:#536158;--soft:#3b4840;--accent:#c4dcc7;--on-accent:#1b2820}
-:root[data-font=serif]{--reading-font:Georgia,"Times New Roman",serif}
+:root[data-font=serif],:root[data-font=georgia]{--reading-font:Georgia,"Times New Roman",serif}
+:root[data-font=palatino]{--reading-font:"Palatino Linotype","Book Antiqua",Palatino,Georgia,serif}
+:root[data-font=times]{--reading-font:"Times New Roman",Times,serif}
+:root[data-font=sans]{--reading-font:Arial,Helvetica,sans-serif}
 body{background:var(--page);color:var(--ink);font-family:var(--reading-font)}
 aside,.card,.summary,.calendar button,input,textarea,select{background:var(--surface);color:var(--ink);border-color:var(--border)}
 aside{border-color:var(--border)}
@@ -27,3 +30,8 @@ a,.card summary{color:var(--accent)}.pill{color:var(--ink);background:var(--soft
 label,.label,.summary small,.section-head p,.note,.aside-bottom small{color:var(--muted)}
 input::placeholder,textarea::placeholder{color:var(--muted);opacity:.8}
 .task-steps{padding-left:1.35rem;line-height:1.7;color:var(--ink)}.task-steps li{margin:6px 0}.resource-note{padding:10px 12px;border-left:3px solid var(--accent);background:var(--soft);color:var(--ink)}.resource-links{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin:14px 0}.task details p{line-height:1.65}.task h3 small{font-weight:400;color:var(--muted)}
+.task-status{font-size:11px!important;color:var(--muted)!important;margin-top:7px!important}.timer,.carry{margin-top:18px;padding:15px;background:var(--soft);border-radius:7px}.timer output{display:block;margin:8px 0;font:600 1.5rem/1.2 monospace;color:var(--ink)}.timer .actions{margin:0 0 10px}.timer .muted{margin-top:8px}.text-button{background:none;border:0;color:inherit;text-decoration:underline;font:inherit;cursor:pointer}.carry .button{margin-top:9px}
+
+/* Keep headings and reading text in the selected scholarly typeface. */
+.hero h1,.section-head h2,h2,.side-card h3,.day-number,.welcome h1,.welcome-art strong{font-family:var(--reading-font)}
+body{font-size:16px;line-height:1.5}.task p,.muted,.side-card p,.card details{font-size:14px}.task h3{font-size:16px}.carry label{margin-top:10px}

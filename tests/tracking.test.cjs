@@ -1,0 +1,18 @@
+const assert = require('node:assert/strict');
+const {statusOf,elapsedSeconds,validateScore,advanceTimer,remindersFor}=require('../tracking.js');
+assert.equal(statusOf({done:true}),'done');
+assert.equal(statusOf({done:false}),'todo');
+assert.equal(statusOf({done:true,status:'deferred'}),'deferred');
+assert.equal(elapsedSeconds({elapsed:12,startedAt:1000},5500),16);
+assert.equal(elapsedSeconds({elapsed:12,startedAt:null},5500),12);
+assert.equal(elapsedSeconds({elapsed:12,startedAt:9000},5500),12);
+assert.deepEqual(advanceTimer({elapsed:12,startedAt:1000},5500,'pause'),{elapsed:16,startedAt:null});
+assert.deepEqual(advanceTimer({elapsed:16,startedAt:null},6000,'start'),{elapsed:16,startedAt:6000});
+assert.equal(validateScore({correct:'7',wrong:'2',blank:'1',total:'10'}),true);
+assert.equal(validateScore({correct:'7',wrong:'3',blank:'1',total:'10'}),false);
+assert.equal(validateScore({correct:'0',wrong:'',blank:'',total:'0'}),true);
+assert.equal(validateScore({correct:'-1',total:'5'}),false);
+assert.equal(validateScore({correct:'1.5',total:'5'}),false);
+assert.equal(validateScore({correct:'9',total:''}),true);
+assert.deepEqual(remindersFor({'2026-12-09':{reading:{carryTo:'2026-12-12'}},'2026-12-10':{grammar:{carryTo:'2026-12-12'}}},'2026-12-12'),[{source:'2026-12-09',key:'reading'},{source:'2026-12-10',key:'grammar'}]);
+console.log('PASS: legacy statuses, timer persistence arithmetic, and score validation');
