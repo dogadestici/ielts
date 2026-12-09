@@ -16,7 +16,7 @@ GitHub'da `ielts` adlı bir repo oluşturup dosyaları yükleyin. Settings → P
 
 ## Durum ve sınırlamalar
 
-52 günlük plan mevcuttur. Görevlerde kaynaklar kütüphane seviyesindedir; her gün için belirli test veya soru doğrulanmamıştır. Soru bankası, otomatik puanlama, interaktif grammar/vocabulary alıştırmaları, yerel çift panelli Reading, ayrıntılı analiz ve spaced repetition henüz uygulanmamıştır. Süreler genel tahmindir; müfredattaki deneme ve kamp sürelerini yansıtmayabilir. Geri bildirim ve yedek doğrulaması temel düzeydedir. Tam kapsamlı orijinal şartname uygulanmış sayılmamalıdır. Haricî kaynaklar çevrimdışı çalışmaz.
+52 günlük plan mevcuttur. Görevlerde kaynaklar kütüphane seviyesindedir; her gün için belirli test veya soru doğrulanmamıştır. Soru bankası, otomatik puanlama, yerel çift panelli Reading, ayrıntılı analiz ve spaced repetition henüz uygulanmamıştır. Süreler genel tahmindir; müfredattaki deneme ve kamp sürelerini yansıtmayabilir. Geri bildirim ve yedek doğrulaması temel düzeydedir. Tam kapsamlı orijinal şartname uygulanmış sayılmamalıdır. Haricî kaynaklar çevrimdışı çalışmaz.
 
 ## Daily plan and source verification
 
@@ -25,3 +25,7 @@ All 52 days have four guided task cards with time budgets, steps and source or r
 ## Task records and timers
 
 Each task has a status, an optional reminder on a chosen later study day, source and score fields, notes, a manually entered duration, and a clock-based timer. Running timers continue when the tab is closed; pause for breaks. Previous done checkboxes remain readable. A reminder links back to the original day and does not automatically move or duplicate the task. All records remain on the current browser and origin; the JSON backup includes them. Run `node tests/tracking.test.cjs` for status compatibility, timer arithmetic and score validation.
+
+## Grammar Academy and Vocabulary Lab
+
+Each of the 52 study days points to a short original grammar lesson and a three-question interactive exercise. Questions are learning material, not official IELTS items; mixed diagnostic days use a focused companion lesson. Vocabulary offers a rotating set from a bank of 45 original words, a personal dictionary and self-rated spaced review at 1, 3, 7 and 14 day intervals. Words and quiz choices are included in JSON backups. These starter sets repeat and do not yet cover the full originally requested curriculum or larger question bank. Test with `node tests/academy.test.cjs`.
