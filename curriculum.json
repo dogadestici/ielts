@@ -1,0 +1,418 @@
+[
+  {
+    "date": "2026-12-09",
+    "mode": "D",
+    "reading": "R-BC veya R-IDP, yeni tam 40 soru/60 dk; dikkat kaybı ve ham skor",
+    "grammar": "Karışık tanı I: tense, articles, SVA, cümle",
+    "vocabulary": "Akademik tanı I: context, word families",
+    "extra": "İlk profil ve günlük rapor, yanlış 3 soru"
+  },
+  {
+    "date": "2026-12-10",
+    "mode": "D",
+    "reading": "R-MINI 1 passage, süresiz sonra süre kaydı; kanıt bulma",
+    "grammar": "Karışık tanı II: modals, countability, prepositions",
+    "vocabulary": "Tanı II: collocations ve paraphrase",
+    "extra": "L-BC yeni tam Listening 40 soru, bir kez dinle"
+  },
+  {
+    "date": "2026-12-11",
+    "mode": "D",
+    "reading": "1 passage; her paragrafın ana fikri, 15–20 dk",
+    "grammar": "Tanı III: relative clauses, linkers, verb patterns",
+    "vocabulary": "Tanı III: word form ve spelling",
+    "extra": "W-BC Task 2 tam essay 40 dk; Task 1 tanısını 13 Aralıkta tamamla"
+  },
+  {
+    "date": "2026-12-12",
+    "mode": "D",
+    "reading": "1 passage T/F/NG, kanıt işaretle",
+    "grammar": "Tanı hatalarının düzeltimi",
+    "vocabulary": "Tanıdan çıkan 8 kelime + review",
+    "extra": "Speaking Part 1–3 11–14 dk, ChatGPT sesli"
+  },
+  {
+    "date": "2026-12-13",
+    "mode": "D",
+    "reading": "1 passage, 20 dk, teşhisle karşılaştır",
+    "grammar": "Karışık diagnostik kalan sorular, ilk hata haritası",
+    "vocabulary": "10 kelimelik recall ve eksik set",
+    "extra": "W-BC Task 1 20 dk, ilk haftalık Markdown raporu"
+  },
+  {
+    "date": "2026-12-14",
+    "mode": "N",
+    "reading": "R-MINI T/F/NG, 1 passage, 20 dk",
+    "grammar": "Sentence structure, fragments, run-ons",
+    "vocabulary": "Evidence, claim, support, contradict",
+    "extra": "Listening Part 1 form completion L-BC"
+  },
+  {
+    "date": "2026-12-15",
+    "mode": "N",
+    "reading": "Y/N/NG, 1 passage, görüş/olgu ayrımı",
+    "grammar": "Present/past tenses, stative verbs",
+    "vocabulary": "Education, study, assessment",
+    "extra": "Writing Task 2 opinion: university education and employment, plan + essay"
+  },
+  {
+    "date": "2026-12-16",
+    "mode": "N",
+    "reading": "Matching headings, 1 passage; paragraf özeti",
+    "grammar": "Present perfect vs past simple",
+    "vocabulary": "Change, trend, increase/decrease",
+    "extra": "Writing Task 1 line graph, özgün veri"
+  },
+  {
+    "date": "2026-12-17",
+    "mode": "N",
+    "reading": "Matching information, 1 passage",
+    "grammar": "Subject–verb agreement",
+    "vocabulary": "Research and discovery",
+    "extra": "Listening Part 2 maps/directions, L-IDP"
+  },
+  {
+    "date": "2026-12-18",
+    "mode": "N",
+    "reading": "Sentence completion; word limit",
+    "grammar": "Articles a/an/the/zero",
+    "vocabulary": "Environment, resources",
+    "extra": "Speaking Part 1, home/study; Part 2 describe a place"
+  },
+  {
+    "date": "2026-12-19",
+    "mode": "N",
+    "reading": "Summary completion, 1 passage",
+    "grammar": "Countable/uncountable, quantifiers",
+    "vocabulary": "Data, proportion, amount, number",
+    "extra": "Writing Task 1 bar chart, özgün grafik"
+  },
+  {
+    "date": "2026-12-20",
+    "mode": "N",
+    "reading": "2 passage, 35–40 dk, mola yok",
+    "grammar": "Haftalık mixed quiz + hata düzelt",
+    "vocabulary": "7 günlük SRS, 10 kelime recall",
+    "extra": "Listening Part 3 discussion, L-BC; haftalık rapor"
+  },
+  {
+    "date": "2026-12-21",
+    "mode": "N",
+    "reading": "Matching features, names and claims",
+    "grammar": "Pronouns and reference",
+    "vocabulary": "People, theories, innovation",
+    "extra": "Writing Task 2 discussion: public versus private research funding"
+  },
+  {
+    "date": "2026-12-22",
+    "mode": "N",
+    "reading": "Multiple choice, distractors",
+    "grammar": "Modals: ability, obligation, possibility",
+    "vocabulary": "Technology, risk, uncertainty",
+    "extra": "Listening Part 4 lecture and notes"
+  },
+  {
+    "date": "2026-12-23",
+    "mode": "N",
+    "reading": "Diagram labelling, short answers",
+    "grammar": "Passive voice",
+    "vocabulary": "Process verbs, manufacture, stages",
+    "extra": "Writing Task 1 process diagram, özgün şekil"
+  },
+  {
+    "date": "2026-12-24",
+    "mode": "N",
+    "reading": "Matching sentence endings, 1–2 passage",
+    "grammar": "Defining/non-defining relative clauses",
+    "vocabulary": "Description and classification",
+    "extra": "Speaking Part 2 person or achievement; Part 3 follow-up"
+  },
+  {
+    "date": "2026-12-25",
+    "mode": "N",
+    "reading": "Table/note/flow-chart completion",
+    "grammar": "Conditionals zero/first/second",
+    "vocabulary": "Health, policy, prevention",
+    "extra": "Writing Task 2 problem–solution: urban pollution"
+  },
+  {
+    "date": "2026-12-26",
+    "mode": "N",
+    "reading": "Zor Passage 3, inference ve 25 dk",
+    "grammar": "Gerunds/infinitives, verb patterns",
+    "vocabulary": "Argument and consequences",
+    "extra": "Listening Part 3 distractor + transcript analysis"
+  },
+  {
+    "date": "2026-12-27",
+    "mode": "M",
+    "reading": "Yeni tam Reading 40/60, 20 dk analiz",
+    "grammar": "Mixed quiz: tense/articles/clauses",
+    "vocabulary": "Haftalık recall ve 5 paraphrase",
+    "extra": "İsteğe bağlı Speaking kısa prova; haftalık rapor"
+  },
+  {
+    "date": "2026-12-28",
+    "mode": "N",
+    "reading": "En zayıf soru türü, 2 passage / 40 dk",
+    "grammar": "Comparatives and modifiers",
+    "vocabulary": "Comparison, contrast, magnitude",
+    "extra": "Writing Task 1 table, doğru veri karşılaştırma"
+  },
+  {
+    "date": "2026-12-29",
+    "mode": "N",
+    "reading": "Skimming/scanning; 2 farklı konu",
+    "grammar": "Although/despite/whereas",
+    "vocabulary": "Concession, debate, perspectives",
+    "extra": "Writing Task 2 advantages/disadvantages: remote work"
+  },
+  {
+    "date": "2026-12-30",
+    "mode": "N",
+    "reading": "Uzun karmaşık cümleleri bölme, 2 passage",
+    "grammar": "Noun phrases, modifiers",
+    "vocabulary": "Word families: noun/verb/adjective",
+    "extra": "Listening Part 4; not alma"
+  },
+  {
+    "date": "2026-12-31",
+    "mode": "N",
+    "reading": "Paraphrase pairs, 2 passage",
+    "grammar": "Prepositions/dependent prepositions",
+    "vocabulary": "Collocations: make/take/conduct",
+    "extra": "Speaking Part 3 education/technology"
+  },
+  {
+    "date": "2027-01-01",
+    "mode": "N",
+    "reading": "Inference ve reference, 2 passage",
+    "grammar": "Reporting verbs",
+    "vocabulary": "Argue, suggest, indicate, demonstrate",
+    "extra": "Writing Task 1 pie charts, overview"
+  },
+  {
+    "date": "2027-01-02",
+    "mode": "N",
+    "reading": "2 passage, 40 dk, word-limit kontrolü",
+    "grammar": "Participle clauses (C1)",
+    "vocabulary": "Economy, employment, productivity",
+    "extra": "Listening Part 1–2, spelling and numbers"
+  },
+  {
+    "date": "2027-01-03",
+    "mode": "M",
+    "reading": "Yeni tam Academic Reading 40/60",
+    "grammar": "Mixed quiz + yanlışlar",
+    "vocabulary": "Haftalık SRS ve aktif hatırlama",
+    "extra": "İsteğe bağlı L full; haftalık rapor"
+  },
+  {
+    "date": "2027-01-04",
+    "mode": "N",
+    "reading": "Yanlış türleri hedefleyen 2 passage",
+    "grammar": "Modals of probability/hedging",
+    "vocabulary": "Likelihood, extent, plausible",
+    "extra": "Writing Task 2 two-part: technology and social life"
+  },
+  {
+    "date": "2027-01-05",
+    "mode": "N",
+    "reading": "Passage 3, başlık/iddia ayrımı",
+    "grammar": "Punctuation and sentence boundaries",
+    "vocabulary": "Culture, heritage, history",
+    "extra": "Speaking Part 2 memorable event / Part 3"
+  },
+  {
+    "date": "2027-01-06",
+    "mode": "N",
+    "reading": "2 passage 40 dk, dikkat ve süre",
+    "grammar": "Parallelism and coordination",
+    "vocabulary": "Society, demographic, inequality",
+    "extra": "Listening Part 3–4, mixed question types"
+  },
+  {
+    "date": "2027-01-07",
+    "mode": "N",
+    "reading": "Matching headings + information",
+    "grammar": "Nominalisation, clarity",
+    "vocabulary": "Research methods and evidence",
+    "extra": "Writing Task 1 maps, özgün önce/sonra haritası"
+  },
+  {
+    "date": "2027-01-08",
+    "mode": "N",
+    "reading": "2 passage, lexical distractors",
+    "grammar": "Conditional review, mixed forms",
+    "vocabulary": "Science, energy, sustainability",
+    "extra": "Writing Task 2 opinion: science education, 40 dk"
+  },
+  {
+    "date": "2027-01-09",
+    "mode": "M",
+    "reading": "Yeni tam Reading 40/60",
+    "grammar": "Grammar karışık quiz, 10 soru",
+    "vocabulary": "Word formation review",
+    "extra": "İsteğe bağlı Speaking tam prova"
+  },
+  {
+    "date": "2027-01-10",
+    "mode": "N",
+    "reading": "Tam deneme analizi, yeniden çözüm",
+    "grammar": "En sık 3 grammar hatası",
+    "vocabulary": "Zor kelime ve collocation recall",
+    "extra": "L-BC/IDP yeni Listening full veya 2 part; haftalık rapor"
+  },
+  {
+    "date": "2027-01-11",
+    "mode": "F",
+    "reading": "1 paragraf / 5 T/F/NG sorusu",
+    "grammar": "Tense review",
+    "vocabulary": "8 due words",
+    "extra": "5 dk Part 1"
+  },
+  {
+    "date": "2027-01-12",
+    "mode": "F",
+    "reading": "10 dk headings",
+    "grammar": "Articles",
+    "vocabulary": "8 due words",
+    "extra": "L Part 1 kısa set"
+  },
+  {
+    "date": "2027-01-13",
+    "mode": "F",
+    "reading": "10 dk sentence completion",
+    "grammar": "SVA",
+    "vocabulary": "8 due words",
+    "extra": "Bir essay outline"
+  },
+  {
+    "date": "2027-01-14",
+    "mode": "F",
+    "reading": "10 dk matching information",
+    "grammar": "Countability",
+    "vocabulary": "8 due words",
+    "extra": "5 dk shadowing"
+  },
+  {
+    "date": "2027-01-15",
+    "mode": "F",
+    "reading": "10 dk summary completion",
+    "grammar": "Prepositions",
+    "vocabulary": "8 due words",
+    "extra": "5 dk Part 2 plan"
+  },
+  {
+    "date": "2027-01-16",
+    "mode": "F",
+    "reading": "10–15 dk karışık kısa set",
+    "grammar": "Relative clauses",
+    "vocabulary": "8 due words",
+    "extra": "L Part 2 kısa set"
+  },
+  {
+    "date": "2027-01-17",
+    "mode": "F",
+    "reading": "Hata kuyruğundan 5 soru",
+    "grammar": "Mixed quiz 5 soru",
+    "vocabulary": "Haftalık review",
+    "extra": "Mini haftalık rapor"
+  },
+  {
+    "date": "2027-01-18",
+    "mode": "F",
+    "reading": "10 dk multiple choice",
+    "grammar": "Passive",
+    "vocabulary": "8 due words",
+    "extra": "Grafik overview 2 cümle"
+  },
+  {
+    "date": "2027-01-19",
+    "mode": "F",
+    "reading": "10 dk Y/N/NG",
+    "grammar": "Modals/hedging",
+    "vocabulary": "8 due words",
+    "extra": "5 dk Part 3"
+  },
+  {
+    "date": "2027-01-20",
+    "mode": "F",
+    "reading": "10 dk paraphrase",
+    "grammar": "Concessive linkers",
+    "vocabulary": "8 due words",
+    "extra": "L Part 3 kısa set"
+  },
+  {
+    "date": "2027-01-21",
+    "mode": "F",
+    "reading": "10 dk zor cümle çözümleme",
+    "grammar": "Word forms / gerund",
+    "vocabulary": "8 due words",
+    "extra": "5 dk Speaking"
+  },
+  {
+    "date": "2027-01-22",
+    "mode": "F",
+    "reading": "10 dk eski yanlış / dinlenme seçeneği",
+    "grammar": "Kısa hata review",
+    "vocabulary": "Due words",
+    "extra": "Final bitişi, kamp planı onayı"
+  },
+  {
+    "date": "2027-01-23",
+    "mode": "C",
+    "reading": "Yeni resmî/izinli tam Reading 40/60, kesintisiz",
+    "grammar": "20 soruluk kişisel hata testi",
+    "vocabulary": "20 zor kelime recall",
+    "extra": "Tam L/R/W + Speaking prova (molalı, toplam 3.5–4 saat civarı); baseline kamp"
+  },
+  {
+    "date": "2027-01-24",
+    "mode": "C",
+    "reading": "En zayıf 2 soru türü, 2 passage, kanıt",
+    "grammar": "Writing hataları düzeltme",
+    "vocabulary": "Paraphrase ve word family",
+    "extra": "Task 1 mixed charts + Task 2 essay, iki revizyon"
+  },
+  {
+    "date": "2027-01-25",
+    "mode": "C",
+    "reading": "Yeni tam Reading 40/60 + analiz",
+    "grammar": "Mixed accuracy",
+    "vocabulary": "Aktif collocations",
+    "extra": "Tam Listening 40 soru + transcript analizi, Speaking Part 3"
+  },
+  {
+    "date": "2027-01-26",
+    "mode": "C",
+    "reading": "2 zor passage, 40 dk + kanıt analizi",
+    "grammar": "Cümle birleştirme, punctuation",
+    "vocabulary": "20 kişisel zor kelime",
+    "extra": "Writing Task 1 process/map + Speaking tam prova"
+  },
+  {
+    "date": "2027-01-27",
+    "mode": "C",
+    "reading": "Son yeni tam Reading 40/60",
+    "grammar": "En sık 5 hata, kısa tekrar",
+    "vocabulary": "Kişisel recall",
+    "extra": "Son tam L/R/W + Speaking prova, resmi formatta süreler, tahmini band raporu"
+  },
+  {
+    "date": "2027-01-28",
+    "mode": "C",
+    "reading": "En zayıf tür, 1–2 passage; yeni tam deneme yok",
+    "grammar": "Son hata düzeltmeleri",
+    "vocabulary": "Zor kelimeler, yeni yok",
+    "extra": "En düşük beceriye 40–60 dk, 1 Writing veya Listening, Speaking kısa"
+  },
+  {
+    "date": "2027-01-29",
+    "mode": "C-light",
+    "reading": "10–15 dk eski hatalar, yeni test yok",
+    "grammar": "5 dk kişisel not",
+    "vocabulary": "5–10 dk SRS",
+    "extra": "10 dk Speaking/essay plan, sınav kimliği ve seans kontrolü, dinlenme; toplam 30–60 dk"
+  }
+]
