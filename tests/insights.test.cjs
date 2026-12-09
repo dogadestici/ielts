@@ -1,0 +1,13 @@
+const assert=require('node:assert/strict');
+global.statusOf=e=>e?.status|| (e?.done?'done':'todo');
+const {isISODate,validateFeedback,validateBackup,mergeKeepCurrent,taskMinutes,performanceRecords,feedbackCorrections,weekReport}=require('../insights.js');
+assert.ok(isISODate('2027-01-29'));assert.ok(!isISODate('2027-02-30'));
+const f={schemaVersion:1,date:'2026-12-09',summary:'Review',estimates:{reading:null,writing:6.5},priorities:['Grammar'],corrections:[{skill:'grammar',questionRef:'G1',issue:'Tense',correction:'went',explanation:'Past',repeatAfterDays:1}],nextDayTasks:[{skill:'reading',title:'Evidence',minutes:10,instructions:'Find evidence',relatedErrorIds:[]}]};
+assert.deepEqual(validateFeedback(f,f.date),[]);assert.ok(validateFeedback({...f,date:'2026-12-10'},f.date).length);assert.ok(validateFeedback({...f,estimates:{writing:6.7}},f.date).length);assert.ok(validateFeedback({...f,nextDayTasks:[{skill:'reading',title:'x',minutes:-1,instructions:'',relatedErrorIds:[]}]},f.date).length);
+assert.equal(feedbackCorrections(f)[0].dueDate,'2026-12-10');
+let old={version:1,days:{'2026-12-09':{reading:{done:true,correct:'8',total:'10',durationMinutes:'0'}}},feedback:{},writing:{}};
+assert.deepEqual(validateBackup(old),[]);assert.ok(validateBackup({...old,days:{'2026-02-30':{}}}).length);assert.ok(validateBackup(JSON.parse('{"version":1,"days":{},"feedback":{},"writing":{},"__proto__":{"polluted":true}}')).length);
+assert.deepEqual(mergeKeepCurrent({days:{'2026-12-09':{reading:{notes:'keep'}}}},{days:{'2026-12-09':{reading:{notes:'replace',correct:'1'},grammar:{}}}}),{days:{'2026-12-09':{reading:{notes:'keep'},grammar:{}}}});
+assert.deepEqual(taskMinutes({durationMinutes:'0',timer:{elapsed:300}}),{minutes:0,source:'manual'});
+assert.equal(performanceRecords(old)[0].fullTest,false);assert.equal(weekReport(old,'2026-12-09').records.length,1);
+console.log('PASS: feedback validation, backup compatibility, safe merge, score separation and weekly aggregation');
