@@ -69,3 +69,4 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 @media(max-width:620px){.welcome{min-height:60vh}.welcome-photo{width:75%;top:5%;height:90%;opacity:.12;mask-image:linear-gradient(to right,transparent,black 55%)}.welcome-credit{font-size:9px}}
 
 .brand .mark{display:block;flex:none;object-fit:cover;overflow:hidden}
+@media(min-width:901px){aside nav{overflow-y:auto;min-height:0}}
