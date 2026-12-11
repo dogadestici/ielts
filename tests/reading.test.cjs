@@ -1,6 +1,6 @@
 const assert=require('node:assert/strict');
 const {localPassages,readingScore,questionErrorId}=require('../reading.js');
-assert.equal(localPassages.length,3);
-const ids=new Set();for(const p of localPassages){assert.ok(!ids.has(p.id));ids.add(p.id);assert.equal(p.paragraphs.length,4);assert.equal(p.questions.length,10);p.questions.forEach(q=>{assert.equal(q.length,5);assert.ok(q[1][q[2]]&&q[3]&&q[4]);assert.ok(['A','B','C','D'].includes(q[3]));});}
+assert.equal(localPassages.length,4);
+const ids=new Set();for(const p of localPassages.slice(0,3)){assert.ok(!ids.has(p.id));ids.add(p.id);assert.equal(p.paragraphs.length,4);assert.equal(p.questions.length,10);p.questions.forEach(q=>{assert.equal(q.length,5);assert.ok(q[1][q[2]]&&q[3]&&q[4]);assert.ok(['A','B','C','D'].includes(q[3]));});}
 let q=localPassages[0].questions;assert.deepEqual(readingScore(q,{}),{correct:0,wrong:0,blank:10,total:10});assert.deepEqual(readingScore(q,Object.fromEntries(q.map((x,i)=>[i,x[2]]))),{correct:10,wrong:0,blank:0,total:10});assert.deepEqual(readingScore(q,{0:1}),{correct:0,wrong:1,blank:9,total:10});assert.notEqual(questionErrorId('2026-12-09','a',0),questionErrorId('2026-12-09','a',1));
-console.log('PASS: 3 original passages, 30 answer keys, evidence references and scoring');
+const user=localPassages.find(p=>p.id==='livestock-guard-dogs');assert.equal(user.paragraphs.length,7);assert.equal(user.questions.length,14);assert.equal(user.questionStart,27);let answers=Object.fromEntries(user.questions.map((item,i)=>[i,item[2]]));assert.equal(readingScore(user.questions,answers).correct,14);answers[10]=' JACKALS ';assert.equal(readingScore(user.questions,answers).correct,14);answers[10]=' ';assert.equal(readingScore(user.questions,answers).blank,1);answers[10]='wrong';assert.equal(readingScore(user.questions,answers).wrong,1);console.log('PASS: original passages and Day 1 mixed-format scoring');
